@@ -12,7 +12,7 @@ Download Linaro 4.9.4 Toolchain by Christopher83@XDA (arm-cortex_a7-linux-gnueab
 tar -xvf arm-cortex_a7-linux-gnueabihf-linaro_4.9.4-2015.06-build_2015_07_15.tar.xz
 mv arm-cortex_a7-linux-gnueabihf-linaro_4.9.4-2015.06 linaro_4.9.4
 cd ..
-git clone https://github.com/Joomu/peregrine-kernel.git
+git clone --recursive https://github.com/Joomu/peregrine-kernel.git
 chmod +x build_kernel.sh
 ./build_kernel.sh
 ```
